@@ -1,0 +1,15 @@
+{
+  "name": "meshcore-hangman-bot",
+  "version": "1.0.0",
+  "description": "Meshcore bot for playing hangman in #gameroom-limburg",
+  "type": "module",
+  "main": "hangman_bot.js",
+  "scripts": {
+    "start": "node hangman_bot.js"
+  },
+  "dependencies": {
+    "@liamcottle/meshcore.js": "^1.11.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
